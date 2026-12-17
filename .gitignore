@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.local
+*.log
+.env*
+.DS_Store
+.vscode/*.local.json

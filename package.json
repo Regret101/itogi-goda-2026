@@ -1,0 +1,33 @@
+{
+  "name": "itogi-goda-2026",
+  "version": "1.0.0",
+  "description": "Конструктор викторин и голосований",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build --base=./ --outDir docs",
+    "test": "node --test tests/*.test.mjs",
+    "start": "node lan.mjs"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/playfair-display": "^5.3.1",
+    "canvas-confetti": "^1.9.4",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.93.0",
+    "peerjs": "^1.5.5",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "private": true
+}
